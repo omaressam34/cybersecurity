@@ -11,6 +11,7 @@ A cybersecurity portfolio focused on **Cloud Security** and **Identity and Acces
 ## Featured project
 
 - [Cloud Security Roadmap Dashboard](cloud-security-roadmap-dashboard/) — interactive Arabic roadmap dashboard for learning AWS Cloud Security. [Open the live dashboard](https://omaressam34.github.io/cybersecurity-portfolio/).
+- [AASF — Agentic AI Security Assessment Framework](projects/aasf/README.md) — a private project overview covering the AI agent security assessment engine and its role in a broader security assessment platform.
 
 ## Repository layout
 
