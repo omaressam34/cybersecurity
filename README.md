@@ -12,6 +12,7 @@ A cybersecurity portfolio focused on **Cloud Security** and **Identity and Acces
 
 - [Cloud Security Roadmap Dashboard](cloud-security-roadmap-dashboard/) — interactive Arabic roadmap dashboard for learning AWS Cloud Security. [Open the live dashboard](https://omaressam34.github.io/cybersecurity-portfolio/).
 - [AASF — Agentic AI Security Assessment Framework](projects/aasf/README.md) — a private project overview covering the AI agent security assessment engine and its role in a broader security assessment platform.
+- [IAM Privilege Escalation Analyzer (`iam-pe`)](projects/iam-pe/README.md) — offline, read-only AWS IAM privilege-escalation analyzer with evidence-backed paths, a frozen 148-scenario corpus, and published benchmark results. [Source repository](https://github.com/omaressam34/IAM-Privilege-Escalation-Analyzer).
 
 ## Repository layout
 
